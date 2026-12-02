@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Selected student projects, proposals, and achievements by Franco Riodique.">
+    <meta name="theme-color" content="#f1f2f5">
+    <title>Projects and Achievements | Franco Riodique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js" defer></script>
+  </head>
+  <body class="projects-page">
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand projects-brand" href="/index.html" aria-label="A student portfolio home">A student portfolio</a>
+        <a class="login-link" href="/admin.html">Login</a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a class="nav-link" href="/index.html#home">Home</a>
+          <a class="nav-link" href="/about.html">About</a>
+          <a class="nav-link" href="/skill.html">Skills</a>
+          <a class="nav-link active" href="/project.html" aria-current="page">Projects</a>
+          <a class="nav-link" href="/contact.html">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="projects-showcase">
+      <div class="container projects-page-content">
+        <div class="projects-page-layout">
+          <section class="projects-main" aria-labelledby="projects-title">
+            <h1 id="projects-title">Projects and Achievements</h1>
+            <p class="projects-page-intro">A showcase of selected work and milestones.</p>
+            <section class="featured-projects" aria-labelledby="featured-projects-title">
+              <div class="featured-projects-heading">
+                <h2 id="featured-projects-title">Featured Projects</h2>
+                <p class="project-admin-notice" id="project-admin-notice"></p>
+                <details class="project-upload-panel" id="project-upload-panel" hidden>
+                  <summary>Upload a project <span aria-hidden="true">＋</span></summary>
+                  <div class="project-upload-content">
+                    <p>Admin access is required. Uploads can be PDF, ZIP, JPEG, PNG, GIF, or WebP files up to 25 MB.</p>
+                    <form id="project-upload-form" enctype="multipart/form-data">
+                      <label for="project-title">Project title</label>
+                      <input id="project-title" name="title" type="text" maxlength="100" required>
+                      <label for="project-description">Description</label>
+                      <textarea id="project-description" name="description" rows="3" maxlength="600" required></textarea>
+                      <label for="project-file">Project file (PDF, ZIP, or image; max 25 MB)</label>
+                      <input id="project-file" name="file" type="file" accept=".pdf,.zip,.jpg,.jpeg,.png,.gif,.webp,application/pdf,application/zip,image/jpeg,image/png,image/gif,image/webp" required>
+                      <button type="submit">Upload featured project</button>
+                      <p class="project-upload-status" id="project-upload-status" role="status" aria-live="polite"></p>
+                    </form>
+                    <button class="project-admin-logout" id="project-admin-logout" type="button">Sign out</button>
+                  </div>
+                </details>
+              </div>
+              <div class="project-gallery" id="project-gallery">
+              <article class="project-tile">
+                <img src="/static/project-portfolio.png" alt="Laptop displaying a creative analytics dashboard" loading="lazy">
+                <div class="project-tile-body">
+                  <h2>Portfolio Website Design</h2>
+                  <p>A personal portfolio website showcasing my skills, projects, and achievements.</p>
+                </div>
+              </article>
+              <article class="project-tile">
+                <img src="/static/project-system.png" alt="Laptop displaying a student information system interface" loading="lazy">
+                <div class="project-tile-body">
+                  <h2>Student Information System Proposal</h2>
+                  <p>A proposal for a student information system to streamline academic processes.</p>
+                </div>
+              </article>
+              <article class="project-tile">
+                <img src="/static/project-mobile.png" alt="Mobile phone displaying a student app interface" loading="lazy">
+                <div class="project-tile-body">
+                  <h2>Mobile App UI Concept</h2>
+                  <p>A mobile app UI concept focused on student productivity and engagement.</p>
+                </div>
+              </article>
+            </div>
+            </section>
+          </section>
+
+          <aside class="achievements-panel" aria-labelledby="achievements-title">
+            <h2 id="achievements-title">Achievements<br>and Certificates</h2>
+            <ul>
+              <li>Completed Web Development Certification</li>
+              <li>Python Programming Certificate</li>
+              <li>UI/UX Design Fundamentals Certificate</li>
+              <li>Academic Excellence Award</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
